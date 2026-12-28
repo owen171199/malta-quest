@@ -1,0 +1,18 @@
+{
+  "name": "Malta Quest",
+  "short_name": "Malta Quest",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f3eb",
+  "theme_color": "#153d32",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
